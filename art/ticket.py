@@ -18,7 +18,7 @@ def build():
     card = f"M8 4H{W - 8}q4 0 4 4V{H - 12}q0 4 -4 4H452v-13q0 -9 -9 -9h-6q-9 0 -9 9v13H8q-4 0 -4 -4V8q0 -4 4 -4z"
     waves = "".join(f"M0 {y}" + "q11 -7 22 0t22 0" * 20 for y in range(6, H, 11))
     words = "".join([
-        text("पुढील स्टेशन", 40, 52, 27, ink, 600), text("अगला स्टेशन", 204, 52, 27, ink, 600), text("Next station", 372, 52, 27, ink, 600),
+        text("Next station", 40, 53, 32, ink, 600),
         text("Your team", 36, 138, 98, ink, 800, 112),
         text("Full-time backend, full-stack or AI", 40, 184, 28, ink, 600),
         text("Write to me", 40, 219, 24, violet, 700),
@@ -29,8 +29,8 @@ def build():
         f'<circle cx="{cx}" cy="{cy}" r="60" fill="none" stroke="{violet}" stroke-width="2.500"/>',
         arc_text("AVADHUT KASKAR", cx, cy, 69, 23, violet, -77, 800, 100, 1.4),
         arc_text("OPEN TO WORK", cx, cy, 84, 23, violet, 242, 800, 100, 1.4, inside=True),
-        text("मुंबई", cx, cy - 2, 38, violet, 800, 100, "middle"),
-        text("MUMBAI", cx, cy + 36, 22, violet, 800, 100, "middle", 1),
+        text("MUMBAI", cx, cy + 10, 30, violet, 800, 88, "middle", 1),
+        f'<path d="M{cx - 34} {cy - 22}h68M{cx - 34} {cy + 23}h68" stroke="{violet}" stroke-width="2.5"/>',
     ])
     body = (
         f'<g class="card"><path d="{card}" fill="#F5B5AE"/><g clip-path="url(#card)">'

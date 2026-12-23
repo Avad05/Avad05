@@ -8,7 +8,7 @@ W, H = 880, 520
 LOOP = 19  # seconds from one arrival to the next
 FLOOR = 442  # platform edge, where the train floor meets it
 
-NAME_MR, NAME_EN = "अवधूत कासकर", "AVADHUT KASKAR"
+NAME = "AVADHUT KASKAR"
 ROLE = "Software developer, Mumbai"
 NOW, NEXT = "NOW   CRM AT GOFLOAT", "NEXT  FULL-TIME ROLE"
 HALTS = (
@@ -110,11 +110,11 @@ def background(c, night):
                                   (596, 176, 36, 3, 2), (826, 168, 44, 4, 5)):
         out.append(tower(x, top, w, c["mid"], c["far"], c["pane_lit"], cols, seed, night))
     out += [palm(618, 246, c, .8), chawl(c), palm(850, 236, c, .95)]
-    # Track-side wall: "Do not cross the tracks"
+    # Track-side wall
     out.append(rect(0, 392, W, 50, c["wall"]))
     out.append(rect(0, 392, W, 4, c["steel"]))
-    out.append(text("रूळ ओलांडू नका", 738, 427, 25, c["wall_ink"], 700, 100, "middle"))
-    out.append(text("रूळ ओलांडू नका", 318, 427, 25, c["wall_ink"], 700, 100, "middle"))
+    out.append(text("Do not cross the tracks", 728, 426, 22, c["wall_ink"], 700, 100, "middle"))
+    out.append(text("Do not cross the tracks", 318, 426, 22, c["wall_ink"], 700, 100, "middle"))
     # Overhead line
     for x in (598, 20):
         out.append(rect(x, 178, 7, FLOOR - 178, c["steel"]))
@@ -282,17 +282,16 @@ def dog(c):
 
 
 def name_board(c):
-    x, y, w, h = 48, 154, 540, 174
-    size = 56 * 470 / width(NAME_EN, 56, 800, 100, 1)
+    x, y, w, h = 48, 164, 540, 156
+    size = 56 * 484 / width(NAME, 56, 800, 86, 1)
     out = []
     for px in (x + 56, x + w - 68):
-        out += [rect(px, y + h - 4, 12, 170, c["post"]), rect(px - 8, 494, 28, 6, c["post"], 2)]
+        out += [rect(px, y + h - 4, 12, 498 - y - h, c["post"]), rect(px - 8, 494, 28, 6, c["post"], 2)]
     out += [
         rect(x, y, w, h, "#000", 5), rect(x + 3, y + 3, w - 6, h - 6, c["board"], 3),
         path(f"M{x + 10} {y + 10}h{w - 20}v{h - 20}h{-(w - 20)}z", stroke="#000", sw=2.5),
-        text(NAME_MR, x + w / 2, y + 57, 54, "#000", 700, 100, "middle"),
-        text(NAME_EN, x + w / 2, y + 123, size, "#000", 800, 100, "middle", 1),
-        text(ROLE, x + w / 2, y + 152, 24, "#000", 600, 100, "middle"),
+        text(NAME, x + w / 2, y + 85, size, "#000", 800, 86, "middle", 1),
+        text(ROLE, x + w / 2, y + 126, 29, "#000", 600, 100, "middle"),
     ]
     return "".join(out)
 

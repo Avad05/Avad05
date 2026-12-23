@@ -17,7 +17,7 @@ The station isn't only decoration. My current project answers questions about th
 <a href="https://github.com/Avad05/SafarSaathi">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/safarsaathi-night.svg">
-    <img src="assets/safarsaathi-day.svg" width="100%" alt="A commuter asks in Marathi how long Andheri to Churchgate takes. Gemini reads the question, OpenTripPlanner works out the route, and the reply says: direct local, about 35 minutes.">
+    <img src="assets/safarsaathi-day.svg" width="100%" alt="A commuter asks how long Andheri to Churchgate takes. Gemini reads the question, OpenTripPlanner works out the route, and the reply says: direct local, about 35 minutes.">
   </picture>
 </a>
 </p>

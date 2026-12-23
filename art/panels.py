@@ -98,8 +98,9 @@ class Panel:
 def safarsaathi(theme):
     p = Panel(theme, 266, 13)
     c = p.c
-    ask = ["अंधेरीहून", "चर्चगेटला", "जायला", "किती", "वेळ", "लागेल?"]
-    reply = "थेट लोकल, सुमारे ३५ मिनिटे"
+    ask = ["How", "long", "from", "Andheri", "to", "Churchgate", "?"]
+    places, gap = ("Andheri", "Churchgate"), 8
+    reply = "Direct local, about 35 minutes"
     size, y = 25, 136
 
     # The Western line from Andheri to Churchgate: 16 stations, a lamp at and between each.
@@ -121,15 +122,16 @@ def safarsaathi(theme):
     p.run(line, [(0, -3), (3.4, -3), (7.0, 27), (12.4, 27), (12.5, 31)], 27, pitch)
 
     # The question, typed out, with the two places picked out once it is understood
-    bw = sum(width(w, size, 600, 100) for w in ask) + 11 * (len(ask) - 1) + 36
+    bw = sum(width(w, size, 600, 100) for w in ask) + gap * (len(ask) - 1) + 36
     p.add(f'<path d="M24 34q0 -10 10 -10H{num(24 + bw - 10)}q10 0 10 10V64q0 10 -10 10H46l-14 12v-12q-8 -1 -8 -10z" fill="#fff"/>')
-    space, at, marks = 11, 42, []
+    at, marks = 42, []
     for i, word in enumerate(ask):
         ww = width(word, size, 600, 100)
-        if i < 2:
+        at -= 3 if word == "?" else 0
+        if word in places:
             p.add(f'<rect class="{p.shown((2.2, 12.4))}" x="{num(at - 3)}" y="32" width="{num(ww + 6)}" height="34" rx="5" fill="{ROUTE}"/>')
         marks.append(f'<g class="{p.shown((.25 + i * .25, 12.6))}">{text(word, at, 57, size, "#111", 600, 100)}</g>')
-        at += ww + space
+        at += ww + gap
     p.add(*marks)
     p.label("Gemini reads the question", 856, 57, 23, "end", soft=True)
 
@@ -138,7 +140,7 @@ def safarsaathi(theme):
     p.add(f'<g class="{p.shown((7.3, 12.6))}"><path d="M{num(rx)} 204q0 -10 10 -10H846q10 0 10 10v30q0 9 -8 10v10l-13 -10H{num(rx + 10)}q-10 0 -10 -10z" fill="#CFF5BE"/>'
           + text(reply, rx + 18, 227, size, "#111", 600, 100) + "</g>")
     p.label("OpenTripPlanner supplies every route and time", 24, 227, 23, soft=True)
-    return p.render("SafarSaathi: a commuter asks in Marathi how long Andheri to Churchgate takes. Gemini reads the question, "
+    return p.render("SafarSaathi: a commuter asks how long Andheri to Churchgate takes. Gemini reads the question, "
                     "OpenTripPlanner works out the route, and the reply says a direct local takes about 35 minutes.")
 
 
