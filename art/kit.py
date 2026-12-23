@@ -66,9 +66,10 @@ def text(s, x, y, size, fill, wght=600, wdth=100, anchor="start", track=0, extra
     return f'<path fill="{fill}" {extra} d="{pen.getCommands()}"/>'
 
 
-def arc_text(s, cx, cy, r, size, fill, start_deg, wght=700, wdth=100, track=0, inside=False):
-    """Latin text set around a circle. start_deg is measured clockwise from the top."""
-    out, angle = [], start_deg
+def arc_text(s, cx, cy, r, size, fill, centre_deg, wght=700, wdth=100, track=0, inside=False):
+    """Latin text around a circle, centred on an angle measured clockwise from the top."""
+    span = math.degrees(sum(width(ch, size, wght, wdth) + track for ch in s) / r)
+    out, angle = [], centre_deg + (span / 2 if inside else -span / 2)
     for ch in s:
         w = width(ch, size, wght, wdth) + track
         step = math.degrees(w / r) * (-1 if inside else 1)

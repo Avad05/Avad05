@@ -79,7 +79,7 @@ Question answering over legal documents. Evidence has to clear two checks before
 
 <p>
 <a href="mailto:avadhutkaskar@gmail.com">
-  <img src="assets/ticket.svg" width="100%" alt="A train ticket. Next station: your team. Full-time backend, full-stack or AI. Stamped: Avadhut Kaskar, Mumbai, open to work.">
+  <img src="assets/ticket.svg" width="100%" alt="A train ticket. Next station: your team. Full-time backend, full-stack or AI. Stamped: Avadhut Kaskar, Mumbai, open to full-time roles.">
 </a>
 </p>
 

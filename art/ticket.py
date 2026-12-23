@@ -27,8 +27,8 @@ def build():
     stamp = "".join([
         f'<circle cx="{cx}" cy="{cy}" r="93" fill="none" stroke="{violet}" stroke-width="5"/>',
         f'<circle cx="{cx}" cy="{cy}" r="60" fill="none" stroke="{violet}" stroke-width="2.500"/>',
-        arc_text("AVADHUT KASKAR", cx, cy, 69, 23, violet, -77, 800, 100, 1.4),
-        arc_text("OPEN TO WORK", cx, cy, 84, 23, violet, 242, 800, 100, 1.4, inside=True),
+        arc_text("AVADHUT KASKAR", cx, cy, 69, 22, violet, 0, 800, 96, 1),
+        arc_text("OPEN TO FULL-TIME ROLES", cx, cy, 83, 19.5, violet, 180, 800, 88, 1, inside=True),
         text("MUMBAI", cx, cy + 10, 30, violet, 800, 88, "middle", 1),
         f'<path d="M{cx - 34} {cy - 22}h68M{cx - 34} {cy + 23}h68" stroke="{violet}" stroke-width="2.5"/>',
     ])
@@ -38,5 +38,5 @@ def build():
         f'<path d="M560 {H}L660 0h34L594 {H}zM612 {H}L712 0h12L624 {H}z" fill="#D8343F" opacity=".85"/></g>{words}'
         f'<g class="stamp"><circle cx="{cx}" cy="{cy}" r="95" fill="#F5B5AE" opacity=".82"/><g transform="rotate(-11 {cx} {cy})">{stamp}</g></g></g>'
     )
-    title = "A train ticket. Next station: your team. Full-time backend, full-stack or AI. Stamped: Avadhut Kaskar, Mumbai, open to work."
+    title = "A train ticket. Next station: your team. Full-time backend, full-stack or AI. Stamped: Avadhut Kaskar, Mumbai, open to full-time roles."
     return svg(W, H, title, css, body, f'<clipPath id="card"><path d="{card}"/></clipPath>')
