@@ -7,9 +7,20 @@
 
 I'm a final-year Computer Engineering student in Mumbai and an intern at [GoFloat Technologies](https://www.gofloat.tech/). I build backends, full-stack products, and AI that would rather say nothing than make something up.
 
-The station isn't only decoration. My current project answers questions about the trains.
+The station isn't only decoration. One of my projects, [SafarSaathi](https://github.com/Avad05/SafarSaathi), answers questions about the trains.
 
 ## Now
+
+**Internal CRM at GoFloat:** researching and planning an in-house CRM for our team, and evaluating open-source options (BottleCRM, Twenty, Krayin) on features, architecture and licensing.
+
+## Before
+
+**Equifiz**, a production fintech platform for Indian equities, built with Next.js, TypeScript and PostgreSQL.
+
+- **Fiz Quest:** paper-trading lobbies and 1v1 duels with live standings and daily post-market settlement, load-tested with 5,000 players and 13k contests.
+- **Fiz AI:** answers in 8 Indian languages, voice input and read-aloud, and the daily market brief in market answers.
+
+## Projects
 
 ### [SafarSaathi](https://github.com/Avad05/SafarSaathi)
 
@@ -23,19 +34,6 @@ The station isn't only decoration. My current project answers questions about th
 </p>
 
 A WhatsApp assistant for Mumbai's trains, metro and buses, in Hindi, Marathi and English. The language model only reads the question. Every route and time comes from OpenTripPlanner, so it can't invent a train. Final-year team project, in progress.
-
-### Internal CRM at GoFloat
-
-Researching and planning an in-house CRM for our team, and evaluating open-source options (BottleCRM, Twenty, Krayin) on features, architecture and licensing.
-
-## Before
-
-**Equifiz**, a production fintech platform for Indian equities, built with Next.js, TypeScript and PostgreSQL.
-
-- **Fiz Quest:** paper-trading lobbies and 1v1 duels with live standings and daily post-market settlement, load-tested with 5,000 players and 13k contests.
-- **Fiz AI:** answers in 8 Indian languages, voice input and read-aloud, and the daily market brief in market answers.
-
-## Projects
 
 ### [PR Synthesizer](https://github.com/Avad05/pr_synthesizer)
 
