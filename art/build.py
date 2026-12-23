@@ -7,6 +7,7 @@ Words on the station board and indicator are at the top of station.py.
 """
 from pathlib import Path
 
+import boards
 import panels
 import station
 import ticket
@@ -15,7 +16,7 @@ OUT = Path(__file__).parent.parent / "assets"
 
 if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)
-    pictures = {"ticket": ticket.build()}
+    pictures = {"now": boards.now(), "before": boards.before(), "ticket": ticket.build()}
     for theme in ("day", "night"):
         pictures[f"station-{theme}"] = station.build(theme)
         for name, draw in panels.PANELS.items():

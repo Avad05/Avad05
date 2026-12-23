@@ -11,9 +11,19 @@ The station isn't only decoration. One of my projects, [SafarSaathi](https://git
 
 ## Now
 
+<p>
+<a href="https://www.gofloat.tech/">
+  <img src="assets/now.svg" width="100%" alt="A platform indicator board. Now: a CRM for the GoFloat team. BottleCRM, Twenty and Krayin are each being checked on features, architecture and licensing.">
+</a>
+</p>
+
 **Internal CRM at GoFloat:** researching and planning an in-house CRM for our team, and evaluating open-source options (BottleCRM, Twenty, Krayin) on features, architecture and licensing.
 
 ## Before
+
+<p>
+  <img src="assets/before.svg" width="100%" alt="Equifiz. Fiz Quest, paper-trading duels: two trains swap the lead until the market closes and ranks lock. Load-tested with 5,000 players and 13k contests.">
+</p>
 
 **Equifiz**, a production fintech platform for Indian equities, built with Next.js, TypeScript and PostgreSQL.
 
